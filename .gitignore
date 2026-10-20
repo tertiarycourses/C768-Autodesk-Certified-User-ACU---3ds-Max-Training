@@ -13,3 +13,10 @@ courseware/archive/
 # Licensed/reference AutoCAD Electrical sample projects are delivered through
 # the controlled course Drive package, not the public GitHub repository.
 labs/**/autodesk-electrical-sample-project/
+
+# Facilitator Guide + Assessment Plan embed the answer keys and rubric:
+# trainer-only (Google Drive + TMS), never GitHub
+**/FG_*
+**/FG-*
+**/Assessment_Plan_*
+**/AP-*
